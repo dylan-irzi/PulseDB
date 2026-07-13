@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 <picture>
   <img src="public/assets/logo-pulsedb.svg" alt="PulseDB Logo" width="300" />
@@ -93,13 +93,17 @@ public/                   # Statically served files (logo SVG, favicon)
 **Prerequisites:** Node.js v18+ and npm or yarn.
 
 ```bash
-# 1. Install dependencies
+# 1. Clone the repository
+git clone https://github.com/dylan-irzi/PulseDB.git
+cd PulseDB
+
+# 2. Install dependencies
 npm install
 
-# 2. Start development server
+# 3. Start development server
 npm run dev
 
-# 3. Open in browser → http://localhost:3000
+# 4. Open in browser → http://localhost:3000
 ```
 
 ### 📦 Production Build
@@ -185,13 +189,17 @@ public/                   # Archivos estáticos públicos (logo, favicon)
 **Requisitos Previos:** Node.js v18+ y npm o yarn.
 
 ```bash
-# 1. Instalar dependencias
+# 1. Clonar el repositorio
+git clone https://github.com/dylan-irzi/PulseDB.git
+cd PulseDB
+
+# 2. Instalar dependencias
 npm install
 
-# 2. Iniciar el servidor de desarrollo
+# 3. Iniciar el servidor de desarrollo
 npm run dev
 
-# 3. Abrir en el navegador → http://localhost:3000
+# 4. Abrir en el navegador → http://localhost:3000
 ```
 
 ### 📦 Despliegue en Producción
